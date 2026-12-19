@@ -1,0 +1,8 @@
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+statsmodels>=0.14
+scipy>=1.13
+matplotlib>=3.8
+yfinance>=0.2   # only needed if REFRESH = True
+jupyter

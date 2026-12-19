@@ -1,0 +1,26 @@
+{
+ "rules_registered": "2026-12-19T21:18:38",
+ "RF_PARAMS": {
+  "n_estimators": 300,
+  "max_depth": 8,
+  "min_samples_leaf": 1,
+  "random_state": 42
+ },
+ "REL_PARAMS": {
+  "n_estimators": 300,
+  "max_depth": 3,
+  "min_samples_leaf": 20,
+  "random_state": 42
+ },
+ "TAU": 0.02035,
+ "K": 0.1,
+ "RSI_bands": [
+  37.95,
+  67.89
+ ],
+ "train_rows": 713,
+ "val_rows": 249,
+ "test_rows": 242,
+ "frozen_at": "2026-12-19T21:18:58",
+ "hash": "1841e7003e91"
+}

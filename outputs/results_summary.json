@@ -1,0 +1,352 @@
+{
+ "frozen": {
+  "rules_registered": "2026-12-19T21:18:38",
+  "RF_PARAMS": {
+   "n_estimators": 300,
+   "max_depth": 8,
+   "min_samples_leaf": 1,
+   "random_state": 42
+  },
+  "REL_PARAMS": {
+   "n_estimators": 300,
+   "max_depth": 3,
+   "min_samples_leaf": 20,
+   "random_state": 42
+  },
+  "TAU": 0.02035,
+  "K": 0.1,
+  "RSI_bands": [
+   37.95,
+   67.89
+  ],
+  "train_rows": 713,
+  "val_rows": 249,
+  "test_rows": 242,
+  "frozen_at": "2026-12-19T21:18:58",
+  "hash": "1841e7003e91"
+ },
+ "test_scored_at": "2026-12-19T21:18:59",
+ "validation": {
+  "MAE": {
+   "Naive": 4.47802,
+   "LR (MA20+MA50)": 11.58153,
+   "RF (4 indicators)": 41.8086,
+   "RF-relative": 4.50456
+  },
+  "RMSE": {
+   "Naive": 6.48316,
+   "LR (MA20+MA50)": 15.29012,
+   "RF (4 indicators)": 50.57881,
+   "RF-relative": 6.44319
+  },
+  "R2_price": {
+   "Naive": 0.98353,
+   "LR (MA20+MA50)": 0.90839,
+   "RF (4 indicators)": -0.00247,
+   "RF-relative": 0.98373
+  },
+  "skill_vs_naive": {
+   "Naive": 0.0,
+   "LR (MA20+MA50)": -1.35844,
+   "RF (4 indicators)": -6.80157,
+   "RF-relative": 0.00616
+  },
+  "R2_returns": {
+   "Naive": -0.00225,
+   "LR (MA20+MA50)": -4.25969,
+   "RF (4 indicators)": -43.77862,
+   "RF-relative": 0.01969
+  },
+  "dir_acc": {
+   "Naive": NaN,
+   "LR (MA20+MA50)": 0.47791,
+   "RF (4 indicators)": 0.48594,
+   "RF-relative": 0.48996
+  }
+ },
+ "test": {
+  "MAE": {
+   "Naive": 6.98734,
+   "LR (MA20+MA50)": 19.76022,
+   "RF (4 indicators)": 13.72668,
+   "RF-relative": 7.21807
+  },
+  "RMSE": {
+   "Naive": 9.80836,
+   "LR (MA20+MA50)": 26.35667,
+   "RF (4 indicators)": 20.6126,
+   "RF-relative": 10.0444
+  },
+  "R2_price": {
+   "Naive": 0.9673,
+   "LR (MA20+MA50)": 0.76391,
+   "RF (4 indicators)": 0.8556,
+   "RF-relative": 0.96571
+  },
+  "skill_vs_naive": {
+   "Naive": 0.0,
+   "LR (MA20+MA50)": -1.68717,
+   "RF (4 indicators)": -1.10153,
+   "RF-relative": -0.02407
+  },
+  "R2_returns": {
+   "Naive": -2e-05,
+   "LR (MA20+MA50)": -6.12574,
+   "RF (4 indicators)": -3.30584,
+   "RF-relative": -0.05183
+  },
+  "dir_acc": {
+   "Naive": NaN,
+   "LR (MA20+MA50)": 0.44628,
+   "RF (4 indicators)": 0.52066,
+   "RF-relative": 0.47107
+  },
+  "DM stat": {
+   "Naive": NaN,
+   "LR (MA20+MA50)": 7.60103,
+   "RF (4 indicators)": 6.01708,
+   "RF-relative": 1.96031
+  },
+  "DM p (model better)": {
+   "Naive": NaN,
+   "LR (MA20+MA50)": 1.0,
+   "RF (4 indicators)": 1.0,
+   "RF-relative": 0.97444
+  },
+  "PT p (direction)": {
+   "Naive": NaN,
+   "LR (MA20+MA50)": 0.94862,
+   "RF (4 indicators)": 0.2756,
+   "RF-relative": 0.79695
+  }
+ },
+ "regimes": {
+  "Naive|calm": {
+   "days": 126,
+   "MAE": 7.34825,
+   "MAE % of price": 1.63345,
+   "RMSE": 11.03481,
+   "skill_vs_naive": 0.0
+  },
+  "Naive|volatile": {
+   "days": 116,
+   "MAE": 6.59532,
+   "MAE % of price": 1.53176,
+   "RMSE": 8.27266,
+   "skill_vs_naive": 0.0
+  },
+  "LR (MA20+MA50)|calm": {
+   "days": 126,
+   "MAE": 15.28645,
+   "MAE % of price": 3.4577,
+   "RMSE": 19.893,
+   "skill_vs_naive": -0.80275
+  },
+  "LR (MA20+MA50)|volatile": {
+   "days": 116,
+   "MAE": 24.61966,
+   "MAE % of price": 5.67873,
+   "RMSE": 31.92785,
+   "skill_vs_naive": -2.85944
+  },
+  "RF (4 indicators)|calm": {
+   "days": 126,
+   "MAE": 10.53898,
+   "MAE % of price": 2.3283,
+   "RMSE": 15.37212,
+   "skill_vs_naive": -0.39306
+  },
+  "RF (4 indicators)|volatile": {
+   "days": 116,
+   "MAE": 17.18919,
+   "MAE % of price": 3.91441,
+   "RMSE": 25.09409,
+   "skill_vs_naive": -2.03337
+  },
+  "RF-relative|calm": {
+   "days": 126,
+   "MAE": 7.3755,
+   "MAE % of price": 1.64058,
+   "RMSE": 11.13729,
+   "skill_vs_naive": -0.00929
+  },
+  "RF-relative|volatile": {
+   "days": 116,
+   "MAE": 7.04707,
+   "MAE % of price": 1.63833,
+   "RMSE": 8.70317,
+   "skill_vs_naive": -0.05204
+  }
+ },
+ "conformal": {
+  "Naive|split": {
+   "coverage": 0.79752,
+   "coverage calm": 0.80159,
+   "coverage volatile": 0.7931,
+   "mean width % of price": 4.64741
+  },
+  "Naive|ACI": {
+   "coverage": 0.86364,
+   "coverage calm": 0.83333,
+   "coverage volatile": 0.89655,
+   "mean width % of price": 6.02068
+  },
+  "LR (MA20+MA50)|split": {
+   "coverage": 0.6405,
+   "coverage calm": 0.7619,
+   "coverage volatile": 0.50862,
+   "mean width % of price": 10.106
+  },
+  "LR (MA20+MA50)|ACI": {
+   "coverage": 0.8719,
+   "coverage calm": 0.90476,
+   "coverage volatile": 0.83621,
+   "mean width % of price": 20.02759
+  },
+  "RF-relative|split": {
+   "coverage": 0.75207,
+   "coverage calm": 0.76984,
+   "coverage volatile": 0.73276,
+   "mean width % of price": 4.53619
+  },
+  "RF-relative|ACI": {
+   "coverage": 0.87603,
+   "coverage calm": 0.84127,
+   "coverage volatile": 0.91379,
+   "mean width % of price": 6.36453
+  }
+ },
+ "walkforward": {
+  "MAE": {
+   "Naive": 6.98734,
+   "LR (MA20+MA50) walk-forward": 19.94768,
+   "LR (MA20+MA50) governed (pause rule)": 8.52976,
+   "RF-relative walk-forward": 7.14538,
+   "RF-relative governed (pause rule)": 7.14538
+  },
+  "RMSE": {
+   "Naive": 9.80836,
+   "LR (MA20+MA50) walk-forward": 26.55389,
+   "LR (MA20+MA50) governed (pause rule)": 12.5316,
+   "RF-relative walk-forward": 9.96615,
+   "RF-relative governed (pause rule)": 9.96615
+  },
+  "R2_price": {
+   "Naive": 0.9673,
+   "LR (MA20+MA50) walk-forward": 0.76036,
+   "LR (MA20+MA50) governed (pause rule)": 0.94663,
+   "RF-relative walk-forward": 0.96624,
+   "RF-relative governed (pause rule)": 0.96624
+  },
+  "skill_vs_naive": {
+   "Naive": 0.0,
+   "LR (MA20+MA50) walk-forward": -1.70727,
+   "LR (MA20+MA50) governed (pause rule)": -0.27765,
+   "RF-relative walk-forward": -0.01609,
+   "RF-relative governed (pause rule)": -0.01609
+  },
+  "R2_returns": {
+   "Naive": -2e-05,
+   "LR (MA20+MA50) walk-forward": -6.21877,
+   "LR (MA20+MA50) governed (pause rule)": -0.7076,
+   "RF-relative walk-forward": -0.03442,
+   "RF-relative governed (pause rule)": -0.03442
+  },
+  "dir_acc": {
+   "Naive": NaN,
+   "LR (MA20+MA50) walk-forward": 0.46281,
+   "LR (MA20+MA50) governed (pause rule)": 0.4876,
+   "RF-relative walk-forward": 0.46694,
+   "RF-relative governed (pause rule)": 0.46694
+  },
+  "days paused %": {
+   "Naive": NaN,
+   "LR (MA20+MA50) walk-forward": NaN,
+   "LR (MA20+MA50) governed (pause rule)": 88.01653,
+   "RF-relative walk-forward": NaN,
+   "RF-relative governed (pause rule)": 0.0
+  },
+  "pauses": {
+   "Naive": NaN,
+   "LR (MA20+MA50) walk-forward": NaN,
+   "LR (MA20+MA50) governed (pause rule)": 1.0,
+   "RF-relative walk-forward": NaN,
+   "RF-relative governed (pause rule)": 0.0
+  }
+ },
+ "economic": {
+  "total return": {
+   "Buy & hold": -0.03604,
+   "RF-relative signal (k=0.1)": -0.12705
+  },
+  "ann. vol": {
+   "Buy & hold": 0.35693,
+   "RF-relative signal (k=0.1)": 0.1746
+  },
+  "Sharpe (rf=0)": {
+   "Buy & hold": 0.06878,
+   "RF-relative signal (k=0.1)": -0.72279
+  },
+  "max drawdown": {
+   "Buy & hold": -0.26696,
+   "RF-relative signal (k=0.1)": -0.18678
+  },
+  "days invested": {
+   "Buy & hold": 242.0,
+   "RF-relative signal (k=0.1)": 58.0
+  },
+  "position changes": {
+   "Buy & hold": 1.0,
+   "RF-relative signal (k=0.1)": 23.0
+  }
+ },
+ "ablation": {
+  "RF val RMSE": {
+   "all four": 50.57881,
+   "drop MA20": 50.26794,
+   "drop EMA20": 50.54195,
+   "drop MA50": 48.2924,
+   "drop RSI": 62.37384,
+   "RSI only": 136.45641,
+   "MA20 only": 52.10266
+  },
+  "RF-relative val RMSE": {
+   "all four": 6.44319,
+   "drop MA20": 6.4662,
+   "drop EMA20": 6.4457,
+   "drop MA50": 6.4503,
+   "drop RSI": 6.44375,
+   "RSI only": 6.50847,
+   "MA20 only": 6.49707
+  },
+  "RF \u0394RMSE vs all": {
+   "all four": 0.0,
+   "drop MA20": -0.31087,
+   "drop EMA20": -0.03686,
+   "drop MA50": -2.28641,
+   "drop RSI": 11.79503,
+   "RSI only": 85.8776,
+   "MA20 only": 1.52385
+  },
+  "RF-rel \u0394RMSE vs all": {
+   "all four": 0.0,
+   "drop MA20": 0.02301,
+   "drop EMA20": 0.00251,
+   "drop MA50": 0.00711,
+   "drop RSI": 0.00056,
+   "RSI only": 0.06528,
+   "MA20 only": 0.05388
+  }
+ },
+ "vif": {
+  "MA20": 1424.2,
+  "EMA20": 2016.63,
+  "MA50": 122.28,
+  "RSI": 3.55
+ },
+ "lr_final": {
+  "alpha": 5.109354520371255,
+  "beta_MA20": 1.3445457876519078,
+  "beta_MA50": -0.3556856648172254
+ }
+}
