@@ -1,9 +1,6 @@
-Gate,Evidence (test 2026),Result,PRA SS1/23,Change framework
-G0 Data & evaluation integrity,"split asserts pass, embargo applied, test scored once",PASS,PRA SS1/23 P3 development & use,ADKAR Knowledge
-G1 Minimum skill (LR),"skill -1.687, DM p=1.000",FAIL,P4 independent validation,Kotter: honest urgency
-G1 Minimum skill (RF),"skill -1.102, DM p=1.000",FAIL,P4 independent validation,Kotter: honest urgency
-G1 Minimum skill (RF-relative),"skill -0.024, DM p=0.974",FAIL,P4 independent validation,Kotter: honest urgency
-G2 Limitations documented,RF ceiling 537 USD; use restriction written,PASS,P3 limitations; P5 use restrictions,ADKAR Knowledge
-G3 Conditional-use rules,"tau=0.0203, k=0.1, RSI 38/68 frozen on train/val",PASS,P5 risk mitigants,ADKAR Ability
-G4 Explainability / parsimony,ablation: correlated MAs interchangeable,PASS,P2 governance; BIS explainability,ADKAR Ability
-G5 Monitoring & uncertainty,"ACI coverage 87.6%; pause rule: LR paused 88% of days, RF-rel 0%",PASS,P4 monitoring; P5 escalation,ADKAR Reinforcement / Kotter anchor
+Gate,Evidence,Result
+1. Clean data & fair test,split checks pass; rules written before testing,PASS
+2. Beats the naive forecast,models passing: none,FAIL
+3. Limits written down,price-level RF cannot exceed 537 USD,PASS
+4. Uncertainty shown,90% adaptive range covers 88%,PASS
+5. Monitoring in place,pause rule caught LR (88% of days paused),PASS

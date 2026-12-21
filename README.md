@@ -26,4 +26,4 @@ The notebook reads the CSV snapshot so results are reproducible. Set `REFRESH = 
 
 ## Outputs
 - `figures/` — every chart in the notebook
-- `outputs/test_results.csv`, `outputs/gate_summary.csv`, `outputs/frozen_decisions.json`, `outputs/results_summary.json`
+- `outputs/test_results.csv`, `outputs/gate_summary.csv`, `outputs/results_summary.json`
